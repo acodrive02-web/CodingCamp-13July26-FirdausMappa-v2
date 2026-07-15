@@ -1,0 +1,362 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f3f6fb;
+    color:#333;
+    transition:.3s;
+}
+
+body.dark{
+    background:#1f2937;
+    color:white;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header{
+
+    background:linear-gradient(135deg,#4f46e5,#2563eb);
+
+    color:white;
+
+    padding:40px;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+.theme-container{
+
+    position:absolute;
+
+    right:25px;
+
+    top:25px;
+
+}
+
+#themeBtn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    background:white;
+
+}
+
+.name-box{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+}
+
+.name-box input{
+
+    width:250px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+}
+
+.name-box button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    background:#10b981;
+
+    color:white;
+
+}
+
+.clock{
+
+    margin-top:30px;
+
+}
+
+#time{
+
+    font-size:55px;
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    padding:30px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+body.dark .card{
+
+    background:#374151;
+
+}
+
+.card h2{
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:10px 18px;
+
+    background:#2563eb;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ===========================
+   TIMER
+=========================== */
+
+#timer{
+
+    text-align:center;
+
+    font-size:60px;
+
+    margin:25px 0;
+
+}
+
+.button-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+}
+/* ===========================
+   TODO LIST
+=========================== */
+
+.todo-input{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.todo-input input{
+    flex:1;
+    min-width:220px;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    outline:none;
+}
+
+#taskList{
+    list-style:none;
+}
+
+#taskList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#eef2ff;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+    gap:10px;
+    word-break:break-word;
+}
+
+body.dark #taskList li{
+    background:#4b5563;
+}
+
+.task-text{
+    flex:1;
+}
+
+.completed{
+    text-decoration:line-through;
+    opacity:.6;
+}
+
+.task-actions{
+    display:flex;
+    gap:5px;
+    flex-wrap:wrap;
+}
+
+.task-actions button{
+    padding:8px 12px;
+    font-size:14px;
+}
+
+/* ===========================
+   QUICK LINKS
+=========================== */
+
+.link-input{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.link-input input{
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    outline:none;
+}
+
+#links{
+    margin-top:20px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+#links a{
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+#links a:hover{
+    background:#1d4ed8;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .header{
+        padding:25px;
+    }
+
+    #time{
+        font-size:40px;
+    }
+
+    #timer{
+        font-size:45px;
+    }
+
+    .container{
+        grid-template-columns:1fr;
+        padding:15px;
+    }
+
+    .todo-input{
+        flex-direction:column;
+    }
+
+    .button-group{
+        flex-direction:column;
+    }
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+}

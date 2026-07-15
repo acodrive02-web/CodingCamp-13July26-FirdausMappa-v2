@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Life Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="theme-container">
+            <button id="themeBtn">🌙</button>
+        </div>
+
+        <h1 id="greeting">Good Morning</h1>
+
+        <div class="name-box">
+            <input type="text"
+                id="username"
+                placeholder="Enter your name">
+
+            <button id="saveName">
+                Save
+            </button>
+        </div>
+
+        <h2 id="displayName">Welcome!</h2>
+
+        <div class="clock">
+
+            <h1 id="time">
+                00:00:00
+            </h1>
+
+            <p id="date">
+                Monday, 13 July 2026
+            </p>
+
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <!-- ===================== -->
+        <!-- FOCUS TIMER -->
+        <!-- ===================== -->
+
+        <section class="card">
+
+            <h2>🎯 Focus Timer</h2>
+
+            <h1 id="timer">
+                25:00
+            </h1>
+
+            <div class="button-group">
+
+                <button id="startBtn">
+                    Start
+                </button>
+
+                <button id="stopBtn">
+                    Stop
+                </button>
+
+                <button id="resetBtn">
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ===================== -->
+        <!-- TODO LIST -->
+        <!-- ===================== -->
+
+        <section class="card">
+
+            <h2>📝 To Do List</h2>
+
+            <div class="todo-input">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Write your task...">
+
+                <button id="addTask">
+                    Add
+                </button>
+
+            </div>
+
+            <ul id="taskList">
+
+            </ul>
+
+        </section>
+
+        <!-- ===================== -->
+        <!-- QUICK LINKS -->
+        <!-- ===================== -->
+
+        <section class="card">
+
+            <h2>🔗 Quick Links</h2>
+
+            <div class="link-input">
+
+                <input
+                    type="text"
+                    id="linkName"
+                    placeholder="Website Name">
+
+                <input
+                    type="url"
+                    id="linkUrl"
+                    placeholder="https://example.com">
+
+                <button id="saveLink">
+                    Save Link
+                </button>
+
+            </div>
+
+            <div id="links">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
